@@ -1,14 +1,14 @@
-# Installing NodeJS LTS 12
+## Installing NodeJS LTS 12
 ``` bash
 # As root
 curl -sL https://deb.nodesource.com/setup_12.x | bash -
 apt-get install -y nodejs
 ```
 
-# Copy Timing-NodeJS onto the Pi
+## Copy Timing-NodeJS onto the Pi
 I copied the Folder into the home directory of the pi user /home/pi/Timing-NodeJS
 
-# Create systemd service to start and stop Timing-NodeJS
+## Create systemd service to start and stop Timing-NodeJS
 
 Create a new service file /etc/systemd/system/Timing.service 
 
@@ -40,7 +40,7 @@ WantedBy=multi-user.target
 ``` sudo systemctl daemon-reload```
 
 
-# Controlling Timing.service
+## Controlling Timing.service
 
 - Start
   - ```sudo systemctl start Timing.service```
