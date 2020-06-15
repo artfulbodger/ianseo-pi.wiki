@@ -6,9 +6,11 @@ apt-get install -y nodejs
 ```
 
 ## Copy Timing-NodeJS onto the Pi
-I copied the Folder into the home directory of the pi user /home/pi/Timing-NodeJS
+I copied the Folder into the home directory of the pi user /home/pi/WATiming
 
-## Create systemd service to start and stop Timing-NodeJS
+install dependencies `npm install`
+
+## Create systemd service to start and stop WATiming
 
 Create a new service file /etc/systemd/system/Timing.service 
 
@@ -18,16 +20,16 @@ Description=Timing for Archery
 After=network.target
 
 [Service]
-WorkingDirectory=/home/pi/Timing-NodeJS
-ExecStart=/usr/bin/nodejs /home/pi/Timing-NodeJS/app.js  
+WorkingDirectory=/home/pi/WATiming
+ExecStart=/usr/bin/nodejs /home/pi/WATiming/app.js  
 Restart=always
 RestartSec=5
 StandardOutput=syslog
 StandardError=syslog
-SyslogIdentifier=Timing-NodeJS
+SyslogIdentifier=WATiming
 StandardOutput=syslog
 StandardError=syslog
-User=ianseo
+User=pi
 Environment=NODE_ENV=production
 
 [Install]
