@@ -1,4 +1,7 @@
 [[[https://www.ianseo.net/images/ianseo1.png|alt="i@anso Logo"|height=94px|width=200px]]](https://ianseo.net)
+
+* [Home](https://github.com/artfulbodger/ianseo-pi/wiki)
+
 ### Customising Raspberry Pi OS
 * [Boot spalsh screen](https://github.com/artfulbodger/ianseo-pi/wiki/OS-Customisations#raspberry-pi-splash-screen)
 * [MOTD](https://github.com/artfulbodger/ianseo-pi/wiki/OS-Customisations#add-motd)
