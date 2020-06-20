@@ -1,5 +1,7 @@
 ## Welcome to the ianseo-pi wiki!
 
+![image|height=640px|width=320px](images/ianseo-pi.png)
+
 This documentation should provide enpugh information to build a Raspberry Pi OS image from Scratch, add all dependancies, configure the OS and build image files to distribute with NOOBS
 
 * Install Raspbery Pi OS
