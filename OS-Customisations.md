@@ -13,5 +13,8 @@ The file names are the epoch time when they were created
 
 ## Raspberry Pi splash screen
 
-We can replace the Splash screen displayed at boot.  replace the file loacted in /usr/share/plymouth/themes/pix/splash.png 
+We can replace the Splash screen displayed at boot.  replace the file loacted in /usr/share/plymouth/themes/pix/splash.png
+``` bash
+sudo cp ~/my_splash.png /usr/share/plymouth/themes/pix/splash.png
+```
 
