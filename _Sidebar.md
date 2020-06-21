@@ -12,12 +12,7 @@
   * [ianseo install](https://github.com/artfulbodger/ianseo-pi/wiki/Build-Pi#ianseo-system-setup)
   * [SQL security](https://github.com/artfulbodger/ianseo-pi/wiki/Build-Pi#sql-root-user-security)
 * [Install Webmin](https://github.com/artfulbodger/ianseo-pi/wiki/Build-Pi#sql-root-user-security)
-
-### Customising Raspberry Pi OS
-* [Boot spalsh screen](https://github.com/artfulbodger/ianseo-pi/wiki/OS-Customisations#raspberry-pi-splash-screen)
-* [MOTD](https://github.com/artfulbodger/ianseo-pi/wiki/OS-Customisations#add-motd)
-* [Webmin Custom Commands](https://github.com/artfulbodger/ianseo-pi/wiki/OS-Customisations#webmin-custom-commands)
-
+* [OS Customisations](https://github.com/artfulbodger/ianseo-pi/wiki/OS-Customisations)
 
 ### WA Timing System
 * [Add WA Timing System to Pi](https://github.com/artfulbodger/ianseo-pi/wiki/Set-Up-Timing-NodeJS#copy-timing-nodejs-onto-the-pi)
