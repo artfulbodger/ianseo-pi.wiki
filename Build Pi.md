@@ -21,6 +21,8 @@ curl -sL https://raw.githubusercontent.com/artfulbodger/ianseo-pi/master/os%20fi
     * 5 Interface Options
     * P2 SSH
     * P3 VNC
+  * Enable autologin to desktop
+  * Change hostname to ianseo
 * Reboot
 
 ### Install necessary packages for ianseo
