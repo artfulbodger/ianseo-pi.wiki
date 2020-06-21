@@ -3,11 +3,19 @@
 ### Getting the OS Ready
 
 * Image SDcard with Raspbrry OS Lite
-* Update installed stack `sudo apt update && sudo apt upgrade -y`
-* Install PIXEL Desktop `sudo apt install raspberrypi-ui-mods`
-* Install VNC Server `sudo apt install realvnc-vnc-server -y`
-* Install the local browser `sudo apt install chromium-browser -y`
+
+
+* Update installed stack
+* Install PIXEL Desktop
+* Install VNC Server
+* Install the local browser
 * Reboot
+
+Run this script
+``` bash
+curl -sL https://raw.githubusercontent.com/artfulbodger/ianseo-pi/master/os%20files/installscripts/firstboot | bash -
+```
+
 * Enable Remote interfaces
   * `sudo raspi-config`
     * 5 Interface Options
