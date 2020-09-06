@@ -112,6 +112,38 @@ UPDATE mysql.user SET plugin = 'auth_socket' WHERE User = 'root';
 FLUSH PRIVILEGES;
 EXIT;
 ```
+
+### Set up WATiming
+
+#### Copy Timing-NodeJS onto the Pi
+I copied the Timing-NodeJS.zip file into the home directory of the pi user /home/pi then unzip into /var/www/WATiming
+
+``` bash
+sudo unzip /home/pi/Timing-NodeJS.zip -d /var/www/WATiming
+````
+
+#### Install WATiming
+
+* Install NodeJS
+* Install WATiming using npm in /var/www/WATiming/
+* Clean up npm logs
+* Create Timing.service and add to systemctl
+
+ Run the script using
+
+``` bash
+curl -sL https://raw.githubusercontent.com/artfulbodger/ianseo-pi/master/os%20files/installscripts/WATiming-install | bash -
+```
+
+#### Controlling Timing.service
+
+- Start
+  - ```sudo systemctl start Timing.service```
+- Stop
+  - ```sudo systemctl stop Timing.service```
+- Status
+  - ```sudo systemctl status Timing.service```
+
 ### Installing Webmin
 
 A script has been provided to automate the installation of Webmin.
@@ -149,3 +181,25 @@ Create an additional non root Webmin User
     * Can create and edit commands: No
     * Click Save
   * Click Save
+
+### Adding customisations to OS
+
+* Add motd files
+* Update spalsh screen
+* Update pi user desktop
+
+Run the following script
+
+```bash
+curl -sL https://raw.githubusercontent.com/artfulbodger/ianseo-pi/master/os%20files/installscripts/oscustomisations | bash -
+```
+
+#### Additional Manual Steps
+
+ * Change 'pi' user password
+ * Disbale Bluetooth
+ * Set WiFi Country Code
+ * Disable Screen Saver
+ * Clean up all temporary Install ZIP files from download location
+ * Empty Wastebasket
+ * Clear command history `history -c`
