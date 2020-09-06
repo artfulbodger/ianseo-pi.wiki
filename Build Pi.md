@@ -35,21 +35,38 @@ Run the script using
 curl -sL  https://raw.githubusercontent.com/artfulbodger/ianseo-pi/master/os%20files/installscripts/ianseo-dependancies | bash -
 ```
 
-### Download and install I@nseo
+### Ianseo configuration
+
+The next steps will walk through configuration of the Apache webserver and the SQL database ready to run the ianseo install scripts.
+
+#### Download and install Ianseo
 
 Once all the packages and depancies have been installed download the latest ianseo release from ianseo.net, slecting the ZIP format version.
 
 [https://www.ianseo.net/Releases.php](https://www.ianseo.net/Releases.php)
 
 * Download the zip file from the Releases page above
-* Remove existing web server files `sudo rm /var/www/html/*`
-* Unzip ianseo into the root website folder `sudo unzip <path to zip file> -d /var/www/html/`
-* `sudo chmod -R a+wX /var/www/html`
-* Delete the ianseo config file if present `sudo rm /var/www/html/Common/config.inc.php`
+* Unzip ianseo into the root website folder `sudo unzip <path to zip file> -d /var/www/ianseo/`
 
-### Ianseo configuration
+#### Apache Webserver setup
 
-The next steps will walk through configuration of the Apache webserver and the SQL database ready to run the ianseo install scripts.
+Once the Ianseo files have been unpacked we can set up apache
+
+* Set up apache webserver
+  * max_execution_time = 120
+  * post_max_size = 16M
+  * uplaod_max_filesize = 16M
+  * Restart apache `sudo /etc/init.d/apache2 restart`
+* Remove deault apache website
+* Disable apache default virtual hosts and cleanup
+* Add ianseo apache virtual host
+* Delete the ianseo config file if present
+
+Run the script using
+
+``` bash
+curl -sL  https://raw.githubusercontent.com/artfulbodger/ianseo-pi/master/os%20files/installscripts/php-config | bash -
+````
 
 #### SQL Database setup
 
@@ -69,20 +86,7 @@ sudo mysql -u root -p
 ``` sql
 UPDATE mysql.user SET plugin = 'mysql_native_password' WHERE User = 'root';
 FLUSH PRIVILEGES;
-```
-
-#### Apache Webserver setup
-
-* Configure php to optimum settings, `sudo nano /etc/php/<version>/apache2/php.ini`
-  * max_execution_time = 120
-  * post_max_size = 16M
-  * uplaod_max_filesize = 16M
-  * Restart apache `sudo /etc/init.d/apache2 restart`
-
- Run the script using
-
-``` bash
-curl -sL   https://raw.githubusercontent.com/artfulbodger/ianseo-pi/master/os%20files/installscripts/php-config | bash -
+EXIT;
 ```
 
 #### Ianseo system setup
@@ -106,6 +110,7 @@ sudo mysql -u root -p
 ``` sql
 UPDATE mysql.user SET plugin = 'auth_socket' WHERE User = 'root';
 FLUSH PRIVILEGES;
+EXIT;
 ```
 ### Installing Webmin
 
@@ -117,6 +122,7 @@ A script has been provided to automate the installation of Webmin.
 * updates apt and installs webmin
 * Cleans up temporary files
 * Downloads and adds custom command files
+* Downloads and adds custom logo
 
 Run the script using
 
