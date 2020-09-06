@@ -17,3 +17,5 @@ curl -sL https://raw.githubusercontent.com/artfulbodger/ianseo-pi/master/os%20fi
  * Set WiFi Country Code
  * Disable Screen Saver
  * Clean up all temporary Install ZIP files from download location
+ * Empty Wastebasket
+ * Clear command history `history -c`
