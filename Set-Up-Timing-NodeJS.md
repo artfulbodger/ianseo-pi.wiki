@@ -6,7 +6,9 @@ install dependencies `npm install`
 ## Set up WATiming
 
 * Install NodeJS
-* Create Timing.service
+* Install WATiming using npm in /var/www/WATiming/
+* Clean up npm logs
+* Create Timing.service and add to systemctl
 
  Run the script using
 

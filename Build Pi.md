@@ -129,3 +129,23 @@ Run the script using
 ``` bash
 curl -sL  https://raw.githubusercontent.com/artfulbodger/ianseo-pi/master/os%20files/installscripts/webmin-install | bash -
 ```
+
+#### Set up additional Webmin user
+
+Create an additional non root Webmin User
+
+ * Login into Webmin as user 'pi'
+ * Navigate to Webmin -> Webmin Users
+ * Click 'Create a new Priviledged User'
+  * Username: ianseo
+  * password: GoldenShot
+  * Realname: Ianseo
+  * Available Modules ->Other -> Custom Commands
+  * Create
+* Click back into new ianseo user
+  * Click 'Custom Commands' under Available Modules
+    * Can edit module configuration: No
+    * Commands this user can run: All Commands
+    * Can create and edit commands: No
+    * Click Save
+  * Click Save

@@ -13,6 +13,7 @@
   * [Ianseo install](https://github.com/artfulbodger/ianseo-pi/wiki/Build-Pi#ianseo-system-setup)
   * [SQL security](https://github.com/artfulbodger/ianseo-pi/wiki/Build-Pi#sql-root-user-security)
 * [Install Webmin](https://github.com/artfulbodger/ianseo-pi/wiki/Build-Pi#installing-webmin)
+  * [Set up additional Webmin user](https://github.com/artfulbodger/ianseo-pi/wiki/Build-Pi#Set-up-additional-Webmin-user)
 * [OS Customisations](https://github.com/artfulbodger/ianseo-pi/wiki/OS-Customisations)
 
 ### WA Timing System
